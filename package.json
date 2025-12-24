@@ -28,7 +28,7 @@
     "prepare": "husky",
     "prettier": "prettier --write .",
     "prettier:ci": "prettier --check .",
-    "publish:npm": "cd dist && npm publish",
+    "publish:npm": "npm run build && cd dist && npm publish",
     "test": "rm -rf test-project && tsx src/main.ts -n test-project -g https://api.example.com/graphql -w wss://api.example.com/graphql",
     "test:built": "npm run build && rm -rf test-project && node dist/main.js -n test-project -g https://api.example.com/graphql -w wss://api.example.com/graphql",
     "typescript:check": "tsc --project tsconfig.esbuild.json && tsc --project tsconfig.project.json",
