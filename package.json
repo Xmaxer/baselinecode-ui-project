@@ -1,6 +1,6 @@
 {
   "name": "@baselinecode/ui-project",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Heavily opinionated React UI project template with Vite, TypeScript, GraphQL Relay, TanStack Router, and more",
   "keywords": [
     "react",
@@ -30,6 +30,7 @@
     "prettier:ci": "prettier --check .",
     "publish:npm": "cd dist && npm publish",
     "test": "rm -rf test-project && tsx src/main.ts -n test-project -g https://api.example.com/graphql -w wss://api.example.com/graphql",
+    "test:built": "npm run build && rm -rf test-project && node dist/main.js -n test-project -g https://api.example.com/graphql -w wss://api.example.com/graphql",
     "typescript:check": "tsc --project tsconfig.esbuild.json && tsc --project tsconfig.project.json",
     "version-bump:major": "npm version major --commit-hooks false",
     "version-bump:minor": "npm version minor --commit-hooks false",

@@ -24,15 +24,15 @@ await esbuild.build({
   alias: {
     "@src": "./src",
   },
+  packages: "external",
 });
 
 // Copy package.json
 const packageJson = JSON.parse(fs.readFileSync("package.json", "utf-8"));
 
-// Remove dev dependencies, dependencies, and scripts from published package.json
-// All dependencies are bundled, so we don't need to list them
+// Remove dev dependencies and scripts from published package.json
+// Keep dependencies since we're using packages: "external"
 delete packageJson.devDependencies;
-delete packageJson.dependencies;
 delete packageJson.scripts;
 
 fs.writeFileSync(
