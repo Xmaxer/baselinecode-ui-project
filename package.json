@@ -1,6 +1,6 @@
 {
   "name": "@baselinecode/ui-project",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Heavily opinionated React UI project template with Vite, TypeScript, GraphQL Relay, TanStack Router, and more",
   "keywords": [
     "react",

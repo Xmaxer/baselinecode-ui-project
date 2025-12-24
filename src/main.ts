@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 import { Command } from "commander";
 import spawn from "cross-spawn";
 import * as fs from "node:fs";
